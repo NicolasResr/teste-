@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #F5F7F3;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0C4420;
+    padding: 0 40px;
+    height: 60px;
+}
+
+nav div {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #fff;
+}
+
+nav small {
+    color: #a8d4b0;
+    font-size: 13px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-verde {
+    background: #57AF32;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-borda {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 6px;
+    padding: 8px 18px;
+    cursor: pointer;
+}
+
+/* MAIN */
+main {
+    padding: 32px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* TOPO */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.topo h2 {
+    font-size: 26px;
+}
+
+.topo p {
+    font-size: 14px;
+    color: #6b7a6b;
+    margin-top: 4px;
+}
+
+/* ALERTA */
+.alerta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #FCF5EB;
+    border: 1.5px solid #FA8016;
+    border-radius: 10px;
+    padding: 16px 20px;
+    color: #7a4a10;
+}
+
+.btn-laranja {
+    background: #FA8016;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* GRIDS */
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    gap: 20px;
+}
+
+/* CARD BASE */
+.card {
+    border-radius: 10px;
+    padding: 18px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.card b {
+    font-size: 34px;
+}
+
+.card b span {
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.card small {
+    font-size: 12px;
+}
+
+.card.branco {
+    background: #fff;
+}
+
+.card.branco b {
+    font-size: 15px;
+}
+
+/* KPI CORES */
+.card.laranja {
+    background: #FCF5EB;
+    color: #FA8016;
+}
+
+.card.verde-claro {
+    background: #DFF5DE;
+    color: #57AF32;
+}
+
+.card.verde-medio {
+    background: #EDFAED;
+    color: #116829;
+}
+
+.card.verde-escuro {
+    background: #E5F7E8;
+    color: #0C441D;
+}
+
+/* STATUS CARD (linha horizontal) */
+.grid-2 .card.branco {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.grid-2 .card.branco small {
+    font-size: 12px;
+    color: #6b7a6b;
+}
+
+.grid-2 .card.branco b {
+    font-size: 20px;
+}
+
+/* TEXTOS COLORIDOS */
+.verde-txt {
+    color: #57AF32;
+}
+
+.laranja-txt {
+    color: #FA8016;
+}
+
+.vermelho-txt {
+    color: #D72828;
+}
+
+/* BADGE */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge.verde {
+    background: #DFF5DE;
+    color: #116829;
+}
+
+.badge.amarelo {
+    background: #FAFADA;
+    color: #7a6a10;
+}
+
+.badge.azul {
+    background: #EBF3FF;
+    color: #2457a0;
+}
+
+.badge.vermelho {
+    background: #FDEAEA;
+    color: #D72828;
+}
+
+.badge.cinza {
+    background: #f0f0f0;
+    color: #888;
+}
+
+/* LINHA ENTRE (título + badge lado a lado) */
+.linha-entre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+/* BARRAS DE PROGRESSO */
+.barra-bg {
+    width: 100%;
+    height: 16px;
+    border-radius: 8px;
+}
+
+.barra-fill {
+    height: 16px;
+    border-radius: 8px;
+}
+
+/* RESUMO DA SEMANA */
+.resumo-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.resumo-linha:last-child {
+    border-bottom: none;
+}
+
+.resumo-linha p {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.resumo-linha small {
+    font-size: 11px;
+    color: #6b7a6b;
+}
+
+.resumo-linha b {
+    font-size: 20px;
+}
+
+.resumo-linha div:last-child {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* PRODUTIVIDADE */
+.circulo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 8px solid #57AF32;
+    background: #DFF5DE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 12px auto;
+}
+
+.circulo b {
+    font-size: 22px;
+    color: #111;
+}
+
+/* INFOS ESTUFA */
+.card.branco p {
+    font-size: 13px;
+    color: #5a6a5a;
+    margin-top: 6px;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 16px;
+}
+
+th {
+    background: #DFF5DE;
+    color: #0C4420;
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 12px;
+}
+
+td {
+    padding: 11px 14px;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+tr.par td {
+    background: #FAFCFA;
+}
+
+td.verde-txt,
+td.laranja-txt,
+td.vermelho-txt {
+    font-weight: 600;
+}
